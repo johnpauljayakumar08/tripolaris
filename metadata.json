@@ -1,0 +1,6 @@
+{
+  "name": "Tripolaris Technologies",
+  "description": "Minimalist coming soon page for Tripolaris Technologies with launch notifications and direct email contact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
